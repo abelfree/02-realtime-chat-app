@@ -1,0 +1,17 @@
+{
+  "name": "realtime-chat-app",
+  "version": "0.1.0",
+  "description": "Realtime chat API and WebSocket server",
+  "main": "src/server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.6.1",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2",
+    "ws": "^8.18.3"
+  }
+}
